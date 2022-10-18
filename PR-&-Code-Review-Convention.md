@@ -1,14 +1,15 @@
 # PR Convention
 
-### Title: 문장형으로 작성 부탁드립니다.
+- Title: 문장형으로 작성 부탁드립니다.
 
-### Description: PR Template를 참고 바랍니다.
+- Description: PR Template를 참고 바랍니다.
 
 ---
 
 # Code Review Convention
 
-### Labeling
+- 아래의 라벨링을 코멘트 앞에 붙여주세요.
+
 |Label|Review|Mean|Description|
 |:-:|:-:|-|-|
 |[P1]|Request changes|꼭 반영해주세요.|반영할 수 없다면 합리적인 의견을 통해 리뷰어를 설득할 수 있어야 합니다.|
