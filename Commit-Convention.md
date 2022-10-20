@@ -12,7 +12,7 @@
 |📝|문서관련 파일 수정|
 |🙈|git 및 swiftlint 관련 파일 수정|
 |🍱|Asset 관련 파일 수정|
-
+|🏗️|Build 및 CocoaPod 파일 수정|
 
 # Commit Comment
 - 명령형 문장으로 선언합니다.
